@@ -1,0 +1,16 @@
+.git
+.next
+node_modules
+.codex
+.agents
+.aws
+artifacts
+coverage
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.tsbuildinfo
+.DS_Store
